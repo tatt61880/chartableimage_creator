@@ -20,5 +20,5 @@
 
 ## 作者
 
-Tatt（[X](https://twitter.com/tatt61880) · [GitHub](https://github.com/tatt61880)）
+Tatt（[X](https://x.com/tatt61880) · [GitHub](https://github.com/tatt61880)）
 v0.01（2013年5月2日）
